@@ -1,0 +1,45 @@
+No.,State,Station Name,station_id,longitude,latitude
+1.      ,The Northern,Wadi Halfa,WHF,31.483,21.817
+2.      ,The Northern,Dongola,DNG,30.483,19.167
+3.      ,The Northern,Karima,KRM,31.85,18.55
+4.      ,The Northern,Marwi,Marwi,32.4,18.73
+5.      ,The River Nile,Abu Hamad,ABH,33.317,19.533
+6.      ,The River Nile,Barber,Barber,33.98,18.03
+7.      ,The River Nile,Atbara,ATB,33.967,17.7
+8.      ,The River Nile,Hudaieba,HDB,33.56,17.34
+9.      ,The River Nile,Shendi,SHN,33.26,16.42
+10.    ,The Red Sea,Port Sudan,PSD,37.217,19.583
+11.    ,The Red Sea,Sahilia,PSD,37.229,19.605
+12.    ,Kassala,Kassala,KSL,36.4,15.467
+13.    ,Kassala,Halfa El Gadida,HLG,35.6,15.317
+14.    ,Kassala,Khashm Elgrba,Khashm Elgrba,35.88,14.93
+15.    ,El Gedarif,Gedarif,GDF,35.4,14.033
+16.    ,El Gedarif,Subag,Subag,34.8,15.3
+17.    ,Khartoum,Khartoum,KHA,32.55,15.6
+18.    ,Khartoum,Shambat,SHB,32.32,15.4
+19.    ,Khartoum,Khartoum2,Khartoum2,32.55,15.6
+20.    ,Khartoum,Elrawakeib,Elrawakeib,32.53,15.58
+21.    ,Khartoum,Khartoum1,Khartoum1,32.55,15.6
+22.    ,Khartoum,University of Bahri,Bahri,33.32,16.25
+23.    ,Khartoum,Wadi Seidna,WSN,32.85,16.37
+24.    ,EL Gazira,Wad Medani,WMD,33.483,14.4
+25.    ,Sennar,Sennar,SNR,33.617,13.55
+26.    ,Sennar,Um Benein,UBN,33.57,13.04
+27.    ,Sennar,Abu Naama,ABN,34.133,12.733
+28.    ,The White Nile,Ed Duiem,DUM,32.333,14
+29.    ,The White Nile,Kosti,KST,32.667,13.167
+30.    ,The White Nile,Kenana,Kenana,32.25,15.48
+31.    ,The Blue Nile,Ed Damazine,DMZ,34.383,11.783
+32.    ,North Kordofan,El Obied,OBD,30.233,13.167
+33.    ,West Kordofan,En Nahoud,NHD,28.433,12.7
+34.    ,West Kordofan,Babanousa,BNS,27.817,11.333
+35.    ,South Kordofan,Kadoglei,KDG,29.717,11
+36.    ,South Kordofan,Rashad,RSH,31.05,11.867
+37.    ,South Kordofan,AbuGibaha,AbuGibaha,31.22,11.47
+38.    ,North Darfur,El Fasher,FSH,25.333,13.617
+39.    ,East Darfur,Ed Daien,EDN,26.2,11.75
+40.    ,East Darfur,Gawazut,Gawazut,26.45,11.47
+41.    ,Center Darfur,Zalengie,ZNG,23.48,11.98
+42.    ,West Darfur,El Geniena,GEN,22.45,13.483
+43.    ,South Darfur,Nyala,NYL,24.883,12.05
+44.    ,South Darfur,Nyala Rsearch Center,Nyala Rsearch Center,25.48,12.03

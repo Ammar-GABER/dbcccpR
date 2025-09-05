@@ -1,0 +1,13 @@
+Package: dbcccpR
+Title: A Toolbox for Analyzing Climate Change Projections in Sudan
+Version: 0.1.0
+Authors@R: person("Ammar Mokhtar Gomaha", "Gaber", role = c("aut", "cre"), email = "ammarggaber@gmail.com")
+Description: Tools for visualizing, analyzing, and comparing the Downscaled and Bias-Corrected Climate Change Projections (DBCCCP) dataset for Sudan. It supports spatial visualization of meteorological stations, time series analysis, descriptive statistics, and scenario comparison to inform climate adaptation planning at the state level.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: R (>= 3.5.0)
+Imports: ggplot2, dplyr, readr, lubridate, sf, tidyr, magrittr
+Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
